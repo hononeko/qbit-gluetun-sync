@@ -1,6 +1,6 @@
 module github.com/hononeko/qbit-gluetun-sync
 
-go 1.27.4
+go 1.27.5
 
 require (
 	charm.land/log/v2 v2.0.1
